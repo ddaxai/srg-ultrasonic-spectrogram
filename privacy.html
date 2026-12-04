@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SRG Ultrasonic Spectrogram</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f8f8;
+      --card: #ffffff;
+      --ink: #111111;
+      --muted: #55524d;
+      --border: #d8d5d0;
+      --accent: #ed5229;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1014;
+        --card: #181a20;
+        --ink: #f2f2f2;
+        --muted: #a6aab4;
+        --border: #2a2d36;
+        --accent: #47e6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 6px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+    }
+    .lang-nav {
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .lang-nav a:hover { text-decoration: underline; }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    .highlight {
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin: 16px 0;
+      background: rgba(128, 128, 128, 0.08);
+      border-radius: 0 8px 8px 0;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 36px 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 16px auto 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Privacy Policy · 隐私政策</p>
+      <h1>SRG Ultrasonic Spectrogram</h1>
+      <p class="meta">
+        Package ID: <code>app.srg.ultrasonicspectrogram</code> &nbsp;·&nbsp;
+        Developer: <strong>SRG-HKUST(GZ)</strong> &nbsp;·&nbsp;
+        Effective Date: December 4, 2026
+      </p>
+      <nav class="lang-nav">
+        <a href="#en">English</a> &nbsp;|&nbsp; <a href="#zh">简体中文</a>
+      </nav>
+    </header>
+
+    <section id="en" lang="en">
+      <div class="highlight">
+        <strong>Summary:</strong> SRG Ultrasonic Spectrogram is an offline, on-device acoustic and ultrasonic monitoring tool. We do <strong>not</strong> collect, store, transmit, sell, or share any personal data. All audio, video, spectrograms, and exported files stay strictly on your device unless you explicitly choose to share them.
+      </div>
+
+      <h2>1. Data We Collect</h2>
+      <p>
+        <strong>None.</strong> SRG Ultrasonic Spectrogram (package <code>app.srg.ultrasonicspectrogram</code>) does not require account registration or login, does not contain advertisements, does not embed third-party analytics or tracking SDKs, and does not transmit audio, video, device identifiers, location data, or usage telemetry to any developer or third-party server.
+      </p>
+
+      <h2>2. Device Permissions and How They Are Used</h2>
+      <ul>
+        <li>
+          <strong>Microphone (<code>RECORD_AUDIO</code>) &amp; USB Audio Devices:</strong> Used exclusively on your device to render the real-time acoustic/ultrasonic spectrogram and record uncompressed <code>.wav</code> audio locally when you initiate recording. Audio data never leaves your device automatically.
+        </li>
+        <li>
+          <strong>Camera (<code>CAMERA</code>):</strong> Optional. Used exclusively on your device when you turn on the camera toggle to display a live viewfinder alongside the spectrogram and record synchronized local video (<code>.mp4</code>). Camera frames never leave your device automatically.
+        </li>
+        <li>
+          <strong>Local Files, Media Gallery &amp; Document Picker:</strong> Used exclusively to save your recordings, composited spectrogram videos (<code>.mp4</code>), spectrogram images (<code>.png</code>), and timestamped acoustic tables (<code>.csv</code>) to local storage or your system gallery/Downloads folder, and to import local audio files that you explicitly choose via the system file picker.
+        </li>
+        <li>
+          <strong>Foreground Services:</strong> Used exclusively while actively recording audio, capturing from a connected USB microphone, or compositing a local spectrogram video so the operating system does not interrupt ongoing local processing. A visible system notification is shown whenever a foreground service is active.
+        </li>
+      </ul>
+
+      <h2>3. Data Storage, Retention, and Deletion</h2>
+      <p>
+        All files created by the app are stored locally on your device under your sole control. You can view, share, or permanently delete any recording or exported file at any time from the in-app Files screen or your device's Photos, Files, or Downloads app. Uninstalling the app deletes all app-private data stored on your device. Because we do not collect or hold any user data on external servers, there is no remote account or server-side data to request for deletion.
+      </p>
+
+      <h2>4. Third-Party Sharing</h2>
+      <p>
+        We do not share any user data with third parties. If you tap the system Share button to send a recording, video, PNG image, or CSV file to another app or service, that transfer is initiated solely by you and governed by the receiving service's privacy policy.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        SRG Ultrasonic Spectrogram does not knowingly collect personal information from anyone, including children under the age of 13.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        If future versions of the app introduce features that change how data is handled, this Privacy Policy will be updated at this URL with a new effective date before those changes take effect.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        Developer: <strong>SRG-HKUST(GZ)</strong><br />
+        Email: <a href="mailto:contact@psyduck.tech">contact@psyduck.tech</a>
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="zh" lang="zh-CN">
+      <div class="highlight">
+        <strong>摘要：</strong>SRG Ultrasonic Spectrogram 是一款纯本地离线的声学与超声实时频谱监测工具。我们<strong>不收集、不存储、不上传、不出售也不向任何第三方共享</strong>任何个人数据。所有录音、视频、频谱图与导出文件均仅保留在您的设备本地，除非您主动通过系统分享功能发送。
+      </div>
+
+      <h2>1. 我们收集的数据</h2>
+      <p>
+        <strong>零数据收集。</strong>SRG Ultrasonic Spectrogram（Android 包名：<code>app.srg.ultrasonicspectrogram</code>）无需注册或登录账号，不含任何广告，未集成第三方统计分析、埋点或追踪 SDK，也不会向开发者或任何第三方服务器上传音频、视频、设备标识符、位置信息或使用日志。
+      </p>
+
+      <h2>2. 设备权限及用途说明</h2>
+      <ul>
+        <li>
+          <strong>麦克风（<code>RECORD_AUDIO</code>）与 USB 音频外设：</strong>仅在您的设备本地用于实时渲染可听与超声频谱图，以及在您点击录制时本地保存无损 <code>.wav</code> 音频。音频数据不会自动离开您的设备。
+        </li>
+        <li>
+          <strong>相机（<code>CAMERA</code>）：</strong>可选权限。仅在您主动开启相机开关时在设备本地用于实时取景预览与同步录制 <code>.mp4</code> 视频。相机画面不会自动离开您的设备。
+        </li>
+        <li>
+          <strong>本地存储、系统相册与文件选择器：</strong>仅用于将您录制的音频、合成频谱视频（<code>.mp4</code>）、导出频谱图（<code>.png</code>）与时间戳声学数据表（<code>.csv</code>）保存至本地存储、系统相册或下载目录，以及读取您通过系统文件选择器主动导入的本地音频文件。
+        </li>
+        <li>
+          <strong>前台服务（Foreground Services）：</strong>仅在正在录音、读取已连接的 USB 超声麦克风或本地合成频谱视频期间运行，以防系统中断本地采集与渲染，运行期间会持续显示明确的系统通知。
+        </li>
+      </ul>
+
+      <h2>3. 数据存储、保留与删除</h2>
+      <p>
+        本应用生成的所有文件均完全存储在您的设备本地并由您全权控制。您可随时在应用内「文件」页或手机系统的相册、文件管理、下载目录中查看、分享或永久删除相关文件；卸载应用即会清除应用私有目录中的全部数据。由于我们不在任何远程服务器上存储用户数据，不存在需要远程申请删除的账号或云端记录。
+      </p>
+
+      <h2>4. 第三方共享</h2>
+      <p>
+        本应用不会向任何第三方共享用户数据。当您主动点击系统「分享」按钮将音频、视频、图片或 CSV 发送至其他应用或服务时，该传输完全由您自行发起，并受接收方服务的隐私政策约束。
+      </p>
+
+      <h2>5. 儿童隐私</h2>
+      <p>
+        本应用不会有意收集任何人的个人信息，包括未满 13 周岁的儿童。
+      </p>
+
+      <h2>6. 本政策的变更</h2>
+      <p>
+        若未来版本新增涉及数据处理方式变更的功能，我们将在变更生效前于本网址更新本隐私政策并标注新的生效日期。
+      </p>
+
+      <h2>7. 联系方式</h2>
+      <p>
+        开发者：<strong>SRG-HKUST(GZ)</strong><br />
+        联系邮箱：<a href="mailto:contact@psyduck.tech">contact@psyduck.tech</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    SRG Ultrasonic Spectrogram · <code>app.srg.ultrasonicspectrogram</code>
+  </footer>
+</body>
+</html>
